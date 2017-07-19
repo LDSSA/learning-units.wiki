@@ -7,7 +7,8 @@ docker tag ldssa ldssa/learning-units
 
 ## login to docker to be able to push
 
-`docker login --email <email> --password <password>`
+docker login
+  - ldssa / password
 
 ## push new image
 
