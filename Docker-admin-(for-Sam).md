@@ -3,7 +3,7 @@
 ```
 docker build -t ldssa .
 docker tag ldssa ldssa/learning-units
-``
+```
 
 ## login to docker to be able to push
 
